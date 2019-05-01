@@ -1,2 +1,2 @@
-Welcome to the slgr-suite wiki!
+Welcome to the SLGR-Suite wiki!
 -------------------------------
