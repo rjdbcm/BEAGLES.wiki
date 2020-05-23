@@ -4,6 +4,7 @@ This is the place to come for detailed pages on using the various features of SL
 
 Development News
 ----------------
+> 23-May-2020: Began writing SLGR-Suite wiki pages.
 
 Getting Started with SLGR-Suite
 -------------------------------
