@@ -4,8 +4,8 @@ This is the place to come for detailed pages on using the various features of SL
 
 Development News
 ----------------
-> 23-May-2020: Began writing BEAGLES wiki pages.
-> 23-Jul-2020: Project renamed from SLGR-Suite to BEAGLES
+- 23-May-2020: Began writing BEAGLES wiki pages.
+- 23-Jul-2020: Project renamed from SLGR-Suite to BEAGLES
 
 Getting Started with BEAGLES
 -------------------------------
