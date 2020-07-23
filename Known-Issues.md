@@ -1,3 +1,4 @@
 # Minor
 - Learning rate is not reported as a range, only the minimum.
 # Major
+- Hyperparameter tuning is trial and error with very frustrating start-and-stop behavior
