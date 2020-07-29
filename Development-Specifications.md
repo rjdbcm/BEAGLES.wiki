@@ -3,7 +3,7 @@ Say you want to add an action `myAction` to the main BEAGLES window that is chec
 start by opening `resources/actions/actions.json` and adding:
 ```
 ...],
-"myAction":
+"myAction":[
       "Ctrl+m",
       true,
       false
