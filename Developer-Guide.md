@@ -18,4 +18,7 @@ Say you want to add an action `myAction` to the main BEAGLES window `File` menu 
 <file alias="myAction">resources/icons/myAction-icon.png</file>
 ```
 ### Caveats
-- Actions are global variables - Avoid namespace collisions with imports
+- Actions are global variables - avoid creating namespace collisions with imports when in doubt print the globals() dict with something like:
+```python
+print([': '.join([str(key), str(globals()[key])]) for key in globals()])
+```
