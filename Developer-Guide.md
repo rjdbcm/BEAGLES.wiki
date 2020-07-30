@@ -1,7 +1,6 @@
+## Table of Contents
 <details>
   <summary>Table of Contents:</summary>
-
-## Table of Contents
 
 * [Style](#style)
 * [Main Beagles Window](#main-beagles-window)
