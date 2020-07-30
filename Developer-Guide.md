@@ -39,8 +39,8 @@ import libs.module
 ```
 # Project Directory Structure
 * libs ————————→ local modules library
- * cythonUtils → cython modules
- * dark ———————→ darknet layers and operations
+    * cythonUtils → cython modules
+    * dark ———————→ darknet layers and operations
 
 # Main BEAGLES Window
 ## Adding New Actions to the Main Window
