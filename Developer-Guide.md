@@ -11,9 +11,27 @@
 
 # Style
 `The PEP8 is more what you call 'guidelines' than actual rules.`
-- camelCase for methods
-- PascalCase for classes
+## Naming
+- camelCase for modules, methods, actions, and class attributes
+- snake_case for local variables
+- SCREAMING_SNAKE_CASE for global constants
+- PascalCase for classes, XmlHttpParser is preferable to XMLHTTPParser
 - [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings
+## Imports
+1. Standard Library - shortest name → longest name
+2. Third-party - alphabetical
+3. Local Library - alphabetical
+### Imports Example
+```python
+import os
+import sys
+import errno
+from django.urls import include, path
+import numpy as np
+import PyQt5
+import tensorflow
+import libs.module
+```
 
 # Main BEAGLES Window
 ## Adding New Actions to the Main Window
