@@ -3,9 +3,9 @@
   <summary>Table of Contents:</summary>
 
 * [Style](#style)
-    *[Naming](#naming)
-        *[Imports](#imports)
-            *[Imports Example](#imports-example)
+    * [Naming](#naming)
+        * [Imports](#imports)
+            * [Imports Example](#imports-example)
 * [Main Beagles Window](#main-beagles-window)
     * [Adding New Actions to the Main Window](#adding-new-actions-to-the-main-window)
         * [New Action Caveats](#new-action-caveats)
