@@ -4,7 +4,7 @@
 
 * [Style](#style)
 * [Main Beagles Window](#main-beagles-window)
-** [Adding New Actions to the Main Window](#adding-new-actions-to-the-main-window)
+ * [Adding New Actions to the Main Window](#adding-new-actions-to-the-main-window)
 
 </details>
 
