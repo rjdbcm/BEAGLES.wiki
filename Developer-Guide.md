@@ -1,3 +1,13 @@
+<details>
+  <summary>Table of Contents:</summary>
+
+## Table of Contents
+
+* [Style](#style)
+* [Main Beagles Window](#main_beagles_window)
+
+</details>
+
 # Style
 `The PEP8 is more what you call 'guidelines' than actual rules.`
 - camelCase for methods
