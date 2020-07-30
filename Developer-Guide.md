@@ -11,7 +11,7 @@ Say you want to add an action `myAction` to the main BEAGLES window `File` menu 
    ]
 ```
 
-- Open `libs/ui/callbacks/fileCallbacks` and add the callback `myAction` to the class `FileCallbacks`
+- Open `libs/ui/callbacks/fileCallbacks` and add the callback method `myAction` to the class `FileCallbacks`
 
 - Add your icon `myAction-icon.png` to `resources/icons` and open `resources.qrc` and add the line:
 ```
