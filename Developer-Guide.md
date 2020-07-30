@@ -13,7 +13,7 @@
 </details>
 
 # Style
-`The PEP8 is more what you call 'guidelines' than actual rules.`
+🏴‍☠️`The PEP8 is more what you call 'guidelines' than actual rules.`🏴‍☠️
 ## Naming
 - camelCase for modules, methods, actions, and class attributes
 - snake_case for local variables
