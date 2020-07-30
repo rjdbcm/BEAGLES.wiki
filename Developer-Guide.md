@@ -4,7 +4,7 @@
 ## Table of Contents
 
 * [Style](#style)
-* [Main Beagles Window](#main_beagles_window)
+* [Main Beagles Window](#main-beagles-window)
 
 </details>
 
