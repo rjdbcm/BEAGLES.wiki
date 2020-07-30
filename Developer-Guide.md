@@ -2,6 +2,7 @@
 `The PEP8 is more what you call 'guidelines' than actual rules.`
 - camelCase for methods
 - PascalCase for classes
+- [Google style docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
 
 # Main BEAGLES Window
 ## Adding New Actions to the Main Window
