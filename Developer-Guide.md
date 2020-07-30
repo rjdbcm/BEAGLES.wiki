@@ -1,4 +1,4 @@
-# Style Guide
+# Style
 `The PEP8 is more what you call 'guidelines' than actual rules.`
 - camelCase for methods
 - PascalCase for classes
