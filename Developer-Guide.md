@@ -47,6 +47,8 @@ import libs.module
         * callbacks → callbacks for actions from `resources/actions/actions.json`
         * functions → methods used by callbacks
     * util → utility modules that extend backend functionality
+* requirements → requirements files for pip
+* resources → BEAGLES GUI resources
 
 
 # Main BEAGLES Window
