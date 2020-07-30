@@ -38,9 +38,16 @@ import libs.actions
 import libs.module
 ```
 # Project Directory Structure
-* libs ————————→ local modules library
+* libs → local modules library
     * cythonUtils → cython modules
-    * dark ———————→ darknet layers and operations
+    * dark → darknet layers and operations
+    * net → backend interface modules
+    * scripts → miscellaneous functionality to be moved and non-python scripts
+    * ui → BEAGLES user interface library
+        * callbacks → callbacks for actions from `resources/actions/actions.json`
+        * functions → methods used by callbacks
+    * util → utility modules that extend backend functionality
+
 
 # Main BEAGLES Window
 ## Adding New Actions to the Main Window
