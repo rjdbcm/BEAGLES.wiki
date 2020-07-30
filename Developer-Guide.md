@@ -22,8 +22,8 @@
 - [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings
 ## Imports
 1. Standard Library - shortest name → longest name
-2. Third-party - alphabetical
-3. Local Library - alphabetical
+2. Third-party - alphabetical by module name
+3. Local Library - alphabetical by module name
 ### Imports Example
 ```python
 import os
@@ -33,6 +33,7 @@ from django.urls import include, path
 import numpy as np
 import PyQt5
 import tensorflow
+import libs.actions
 import libs.module
 ```
 
