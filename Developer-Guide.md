@@ -17,3 +17,5 @@ Say you want to add an action `myAction` to the main BEAGLES window `File` menu 
 ```
 <file alias="myAction">resources/icons/myAction-icon.png</file>
 ```
+### Caveats
+- Actions are global variables - Avoid namespace collisions with imports
