@@ -1,5 +1,7 @@
 # Style Guide
-- `PEP8 is more what you call 'guidelines' than actual rules.`
+`The PEP8 is more what you call 'guidelines' than actual rules.`
+- camelCase for methods
+- PascalCase for classes
 
 # Main BEAGLES Window
 ## Adding New Actions to the Main Window
