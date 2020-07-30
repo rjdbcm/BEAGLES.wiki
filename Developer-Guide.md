@@ -1,3 +1,6 @@
+# Style Guide
+- `PEP8 is more what you call 'guidelines' than actual rules.`
+
 # Main BEAGLES Window
 ## Adding New Actions to the Main Window
 Say you want to add an action `myAction` to the main BEAGLES window `File` menu that is checkable and disabled by default with the keyboard shortcut Ctrl+m,
