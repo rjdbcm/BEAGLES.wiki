@@ -5,6 +5,7 @@
 * [Style](#style)
 * [Main Beagles Window](#main-beagles-window)
     * [Adding New Actions to the Main Window](#adding-new-actions-to-the-main-window)
+    * [New Action Caveats](#new-action-caveats)
 
 </details>
 
@@ -33,7 +34,7 @@ Say you want to add an action `myAction` to the main BEAGLES window `File` menu 
 ```xml
 <file alias="myAction">resources/icons/myAction-icon.png</file>
 ```
-### Caveats
+### New Action Caveats
 - Actions are global variables - avoid creating namespace collisions with imports; when in doubt print the globals() dict with something like:
 ```python
 print([': '.join([str(key), str(globals()[key])]) for key in globals()])
