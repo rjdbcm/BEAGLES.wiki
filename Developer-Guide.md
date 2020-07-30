@@ -20,6 +20,7 @@
 - SCREAMING_SNAKE_CASE for global constants
 - PascalCase for classes, XmlHttpParser is preferable to XMLHTTPParser
 - [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings
+- Icon file names should be descriptive of the icon pictogram - to avoid needing duplicate icons for actions with the same icon
 ## Imports
 1. Standard Library - shortest name → longest name
 2. Third-party - alphabetical by module name
