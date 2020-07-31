@@ -20,7 +20,8 @@
 - snake_case for parameters and local variables
 - SCREAMING_SNAKE_CASE for global constants
 - PascalCase for classes; XmlHttpParser is preferable to XMLHTTPParser
-- Icon file names should be descriptive of the icon's pictogram (avoids needing duplicate icons for actions with the same icon)
+- Icon file names should be descriptive of the icon's pictogram 
+(avoids needing duplicate icons for actions with the same icon)
 ## Documentation
 - [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings
 ## Imports
