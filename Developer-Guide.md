@@ -4,8 +4,9 @@
 
 * [Style](#style)
     * [Naming](#naming)
-        * [Imports](#imports)
-            * [Imports Example](#imports-example)
+    * [Documentation](#documentation)
+    * [Imports](#imports)
+        * [Imports Example](#imports-example)
 * [Project Directory Structure](#project-directory-structure)
 * [Main Beagles Window](#main-beagles-window)
     * [Adding New Actions to the Main Window](#adding-new-actions-to-the-main-window)
