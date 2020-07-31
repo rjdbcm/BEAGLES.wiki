@@ -13,15 +13,16 @@
 
 </details>
 
-# Style
+# Style 
 🏴‍☠️`The PEP8 is more what you'd call 'guidelines' than actual rules.`🏴‍☠️
 ## Naming
 - camelCase for modules, methods, actions, and class attributes; xmlParser is preferable to XMLParser
 - snake_case for parameters and local variables
 - SCREAMING_SNAKE_CASE for global constants
 - PascalCase for classes; XmlHttpParser is preferable to XMLHTTPParser
+- Icon file names should be descriptive of the icon's pictogram (avoids needing duplicate icons for actions with the same icon)
+## Documentation
 - [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings
-- Icon file names should be descriptive of the icon's pictogram - to avoid needing duplicate icons for actions with the same icon
 ## Imports
 1. Standard Library - shortest name → longest name; then alphabetically by module name
 2. Third-party - alphabetical by module name
