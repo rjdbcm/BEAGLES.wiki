@@ -13,10 +13,10 @@
 </details>
 
 # Style
-🏴‍☠️`The PEP8 is more what you call 'guidelines' than actual rules.`🏴‍☠️
+🏴‍☠️`The PEP8 is more what you'd call 'guidelines' than actual rules.`🏴‍☠️
 ## Naming
 - camelCase for modules, methods, actions, and class attributes; xmlParser is preferable to XMLParser
-- snake_case for local variables
+- snake_case for parameters and local variables
 - SCREAMING_SNAKE_CASE for global constants
 - PascalCase for classes; XmlHttpParser is preferable to XMLHTTPParser
 - [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings
