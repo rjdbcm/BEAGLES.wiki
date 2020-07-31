@@ -25,6 +25,7 @@
 (avoids needing duplicate icons for actions with the same icon)
 ## Documentation
 - [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings
+- PEP484 type hinting
 ## Imports
 1. Standard Library - shortest name → longest name; then alphabetically by module name
 2. Third-party - alphabetical by module name
