@@ -15,6 +15,7 @@
 
 # Style 
 🏴‍☠️`The PEP8 is more what you'd call 'guidelines' than actual rules.`🏴‍☠️
+- Wrap at ~90 characters
 ## Naming
 - camelCase for modules, methods, actions, and class attributes; xmlParser is preferable to XMLParser
 - snake_case for parameters and local variables
