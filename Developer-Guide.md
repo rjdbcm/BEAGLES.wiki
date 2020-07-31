@@ -8,7 +8,7 @@
     * [Imports](#imports)
         * [Imports Example](#imports-example)
 * [Project Directory Structure](#project-directory-structure)
-* [Main Beagles Window](#main-beagles-window)
+* [Main BEAGLES Window](#main-beagles-window)
     * [Adding New Actions to the Main Window](#adding-new-actions-to-the-main-window)
         * [New Action Caveats](#new-action-caveats)
 
