@@ -23,7 +23,7 @@
 - [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings
 - Icon file names should be descriptive of the icon's pictogram - to avoid needing duplicate icons for actions with the same icon
 ## Imports
-1. Standard Library - shortest name → longest name then alphabetically by module name
+1. Standard Library - shortest name → longest name; then alphabetically by module name
 2. Third-party - alphabetical by module name
 3. Local Library - alphabetical by module name
 ### Imports Example
