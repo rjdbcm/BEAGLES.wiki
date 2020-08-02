@@ -17,8 +17,8 @@
 🏴‍☠️`The PEP8 is more what you'd call 'guidelines' than actual rules.`🏴‍☠️
 - Wrap at ~90 characters
 ## Naming
-- camelCase for modules, methods, actions, and class attributes; xmlParser is preferable to XMLParser
-- snake_case for parameters and local variables
+- camelCase for modules, methods, actions, and class attributes that touch PyQt
+- snake_case for parameters and local variables but also for backend modules, methods, and class attributes.
 - SCREAMING_SNAKE_CASE for global constants
 - PascalCase for classes; XmlHttpParser is preferable to XMLHTTPParser
 - Icon file names should be descriptive of the icon's pictogram  
