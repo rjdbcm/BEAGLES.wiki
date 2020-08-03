@@ -27,6 +27,7 @@
 - [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings
 - [PEP484](https://www.python.org/dev/peps/pep-0484/) type hinting
 ## Imports
+- Do not use relative imports; `from libs.io.yolo import YoloWriter` is preferred to `from ..yolo import YoloWriter`
 1. Standard Library - shortest name → longest name; then alphabetically by module name
 2. Third-party - alphabetical by module name
 3. Local Library - alphabetical by module name
