@@ -1,6 +1,7 @@
 <details>
   <summary>Table of Contents:</summary>
 
+* [Contributing](#contributing)
 * [Style](#style)
     * [Naming](#naming)
     * [Documentation](#documentation)
