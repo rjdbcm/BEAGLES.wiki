@@ -15,7 +15,8 @@
 
 # Contributing
 A note on exec() Usage:  
-In the __init__() for BeaglesMainWindow you will find a bit of metaprogramming for setting up menu actions in the nested function createActions(). Replacement pull requests for this will likely be outright rejected; unless the replacement is simpler and easier to maintain than the business logic using the exec() statement. To quote Ray Hettinger, "There is nothing unholy about using exec."([source](https://bugs.python.org/issue3974)) . 
+
+ In the __init__() for BeaglesMainWindow you will find a bit of metaprogramming for setting up menu actions in the nested function createActions(). Replacement pull requests for this will likely be outright rejected; unless the replacement is simpler and easier to maintain than the business logic using the exec() statement. To quote Ray Hettinger, "There is nothing unholy about using exec."([source](https://bugs.python.org/issue3974)) . 
 
 
 # Style 
