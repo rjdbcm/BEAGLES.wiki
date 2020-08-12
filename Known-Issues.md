@@ -1,4 +1,5 @@
 # Major
+- Only specific versions of opencv-contrib-python (4.0.0.21) QObject::MoveToThread gets confused because OpenCV comes prerolled with it's own Qt, read more [here].
 - YOLOV1 framework is buggy, particularly with flattened layers tensorflow complains about incompatible shapes
 - Checkpoints stop working spontaneously in Tensorflow 2.0.0b
 - Hyperparameter tuning is trial and error with very frustrating start-and-stop behavior
